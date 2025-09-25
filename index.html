@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Carrinho</title>
+<link rel="stylesheet" href="style.css">
+<body>
+    <!--Centraliza o jogo na tela-->
+    <div class="game-wrapper">
+        <!--tela onde o jogo sera desenhado-->
+        <canvas id="gameCanvas" width="600"></canvas>
+        <!--Mensagem de game over escondida até ser necessaria-->
+        <div id="gameOver" class="overlay hidden">
+            <p id="scoreText">Pontuação 0</p>
+            <button id="restartBtn">Reiniciar</button>
+        </div>
+        <!--Instruções simples visiveis abaixo do canvas-->
+        <div class="instructions">
+            <p>Use as setas esquerda - direita para mover. Evite os carros vermelhos!</p>
+        </div>
+    </div>
+    <script src="script.js"></script><!--linka com java script-->
+</body>
+</html>
